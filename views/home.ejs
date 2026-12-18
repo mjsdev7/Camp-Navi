@@ -2,350 +2,355 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Camp Navi — Find Your Place in the Wild</title>
+<title>Camp Navi — Find Your Place in the Wild</title>
 
-    <meta name="description"
-        content="Discover Japan's beautiful campsites. Find your next outdoor adventure with Camp Navi.">
+<meta name="description"
+content="Discover Japan's beautiful campsites. Find your next outdoor adventure with Camp Navi.">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
+<link
+href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+rel="stylesheet">
 
-    <link rel="stylesheet" href="/stylesheets/home.css">
+<link rel="stylesheet" href="/stylesheets/home.css">
 
-    <!-- Removes the dividers in the "Find a campsite" section -->
-    <style>
-        .features-grid .feature-item {
-            border: none;
-            padding: 32px 32px 0 0;
-        }
+<!-- Removes the dividers in the "Find a campsite" section -->
+<style>
+.features-grid .feature-item {
+border: none;
+padding: 32px 32px 0 0;
+}
 
-        @media (min-width: 1024px) {
-            .why-intro h2 {
-                font-size: 62px;
-            }
-        }
-    </style>
+@media (min-width: 1024px) {
+.why-intro h2 {
+font-size: 62px;
+}
+}
+
+/* Hero text no longer has decorative lines, so remove the leftover gap */
+.hero-content .eyebrow,
+.hero-location {
+gap: 0;
+}
+</style>
 </head>
 
 <body>
 
-    <!-- HERO -->
-    <div class="hero">
+<!-- HERO -->
+<div class="hero">
 
-        <header class="site-header">
-            <a href="/" class="brand">Camp<span>Navi.</span></a>
+<header class="site-header">
+<a href="/" class="brand">Camp<span>Navi.</span></a>
 
-            <nav class="main-nav">
-                <a href="/" class="nav-link active">Home</a>
-                <a href="/campgrounds" class="nav-link">Explore</a>
+<nav class="main-nav">
+<a href="/" class="nav-link active">Home</a>
+<a href="/campgrounds" class="nav-link">Explore</a>
 
-                <% if (!currentUser) { %>
-                    <a href="/login" class="nav-link">Login</a>
-                    <a href="/register" class="nav-cta">
-                        Join Camp Navi <span>↗</span>
-                    </a>
-                <% } else { %>
-                    <a href="/logout" class="nav-link">Logout</a>
-                <% } %>
-            </nav>
+<% if (!currentUser) { %>
+<a href="/login" class="nav-link">Login</a>
+<a href="/register" class="nav-cta">
+Join Camp Navi <span>↗</span>
+</a>
+<% } else { %>
+<a href="/logout" class="nav-link">Logout</a>
+<% } %>
+</nav>
 
-            <button class="menu-toggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false">
-                <span></span>
-                <span></span>
-            </button>
-        </header>
+<button class="menu-toggle"
+aria-label="Toggle navigation"
+aria-expanded="false">
+<span></span>
+<span></span>
+</button>
+</header>
 
-        <main class="hero-content">
-            <p class="eyebrow">
-                <span></span> YOUR NEXT ADVENTURE STARTS HERE
-            </p>
+<main class="hero-content">
+<p class="eyebrow">
+YOUR NEXT ADVENTURE STARTS HERE
+</p>
 
-            <h1>
-                Find your place<br>
-                in the <em>wild.</em>
-            </h1>
+<h1>
+Find your place<br>
+in the <em>wild.</em>
+</h1>
 
-            <p class="hero-description">
-                From quiet forest hideaways to lakeside views beneath Mount Fuji.
-                Discover the beauty of camping in Japan.
-            </p>
+<p class="hero-description">
+From quiet forest hideaways to lakeside views beneath Mount Fuji.
+Discover the beauty of camping in Japan.
+</p>
 
-            <a href="/campgrounds" class="explore-button">
-                <span>Explore campgrounds</span>
-                <span class="button-arrow"
-                    style="background: transparent; border: none; box-shadow: none; padding: 0; width: auto; height: auto; color: #263b32;">
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                        width="24"
-                        height="24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true">
-                        <path d="M7 17 17 7" />
-                        <path d="M7 7h10v10" />
-                    </svg>
-                </span>
-            </a>
+<a href="/campgrounds" class="explore-button">
+<span>Explore campgrounds</span>
+<span class="button-arrow"
+style="background: transparent; border: none; box-shadow: none; padding: 0; width: auto; height: auto; color: #263b32;">
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 24 24"
+width="24"
+height="24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.8"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M7 17 17 7" />
+<path d="M7 7h10v10" />
+</svg>
+</span>
+</a>
 
-            <div class="hero-location">
-                <span class="location-line"></span>
-                <span>DISCOVER THE OUTDOORS · JAPAN</span>
-            </div>
-        </main>
+<div class="hero-location">
+<span>DISCOVER THE OUTDOORS · JAPAN</span>
+</div>
+</main>
 
-        <div class="hero-bottom">
-            <span class="scroll-label">SCROLL TO EXPLORE</span>
-            <span class="scroll-line"></span>
-        </div>
+<div class="hero-bottom">
+<span class="scroll-label">SCROLL TO EXPLORE</span>
+<span class="scroll-line"></span>
+</div>
 
-    </div>
+</div>
 
-    <!-- FEATURED CAMPGROUNDS -->
-    <section class="featured-section">
-        <div class="featured-container">
+<!-- FEATURED CAMPGROUNDS -->
+<section class="featured-section">
+<div class="featured-container">
 
-            <div class="section-heading">
-                <div>
-                    <p class="section-eyebrow">FIND YOUR NEXT ESCAPE</p>
-                    <h2>Places worth <em>discovering.</em></h2>
-                </div>
+<div class="section-heading">
+<div>
+<p class="section-eyebrow">FIND YOUR NEXT ESCAPE</p>
+<h2>Places worth <em>discovering.</em></h2>
+</div>
 
-                <a href="/campgrounds" class="view-all-link">
-                    View all campgrounds <span>↗</span>
-                </a>
-            </div>
+<a href="/campgrounds" class="view-all-link">
+View all campgrounds <span>↗</span>
+</a>
+</div>
 
-            <% if (featuredCampgrounds && featuredCampgrounds.length > 0) { %>
+<% if (featuredCampgrounds && featuredCampgrounds.length > 0) { %>
 
-                <div class="featured-grid">
-                    <% featuredCampgrounds.forEach(campground => { %>
+<div class="featured-grid">
+<% featuredCampgrounds.forEach(campground => { %>
 
-                        <a href="/campgrounds/<%= campground._id %>"
-                            class="featured-card">
+<a href="/campgrounds/<%= campground._id %>"
+class="featured-card">
 
-                            <div class="featured-image">
-                                <% if (campground.images && campground.images.length > 0) { %>
-                                    <img
-                                        src="<%= campground.images[0].url %>"
-                                        alt="<%= campground.title %>"
-                                        loading="lazy">
-                                <% } else { %>
-                                    <div class="featured-image-placeholder">
-                                        <span>CampNavi</span>
-                                    </div>
-                                <% } %>
-                            </div>
+<div class="featured-image">
+<% if (campground.images && campground.images.length > 0) { %>
+<img
+src="<%= campground.images[0].url %>"
+alt="<%= campground.title %>"
+loading="lazy">
+<% } else { %>
+<div class="featured-image-placeholder">
+<span>CampNavi</span>
+</div>
+<% } %>
+</div>
 
-                            <div class="featured-card-content">
-                                <p class="featured-location">
-                                    <%= campground.location %>
-                                </p>
+<div class="featured-card-content">
+<p class="featured-location">
+<%= campground.location %>
+</p>
 
-                                <h3><%= campground.title %></h3>
+<h3><%= campground.title %></h3>
 
-                                <span class="featured-card-link">
-                                    Discover campground ↗
-                                </span>
-                            </div>
-                        </a>
+<span class="featured-card-link">
+Discover campground ↗
+</span>
+</div>
+</a>
 
-                    <% }) %>
-                </div>
+<% }) %>
+</div>
 
-            <% } else { %>
+<% } else { %>
 
-                <p class="featured-empty">
-                    New camping destinations are coming soon.
-                </p>
+<p class="featured-empty">
+New camping destinations are coming soon.
+</p>
 
-            <% } %>
+<% } %>
 
-        </div>
-    </section>
+</div>
+</section>
 
-    <!-- WHY CAMP NAVI -->
-    <section class="why-section">
-        <div class="why-container">
+<!-- WHY CAMP NAVI -->
+<section class="why-section">
+<div class="why-container">
 
-            <div class="why-intro">
-                <h2>Find a campsite in Japan</h2>
-                <p>Compare places, check prices and read reviews before you go.</p>
-            </div>
+<div class="why-intro">
+<h2>Find a campsite in Japan</h2>
+<p>Compare places, check prices and read reviews before you go.</p>
+</div>
 
-            <div class="features-grid">
-                <article class="feature-item">
-                    <h3>Search the map</h3>
-                    <p>See campsites by region across Japan.</p>
-                </article>
+<div class="features-grid">
+<article class="feature-item">
+<h3>Search the map</h3>
+<p>See campsites by region across Japan.</p>
+</article>
 
-                <article class="feature-item">
-                    <h3>Check the details</h3>
-                    <p>Photos, location and price per night.</p>
-                </article>
+<article class="feature-item">
+<h3>Check the details</h3>
+<p>Photos, location and price per night.</p>
+</article>
 
-                <article class="feature-item">
-                    <h3>Read reviews</h3>
-                    <p>Hear from people who’ve stayed there.</p>
-                </article>
-            </div>
+<article class="feature-item">
+<h3>Read reviews</h3>
+<p>Hear from people who’ve stayed there.</p>
+</article>
+</div>
 
-        </div>
-    </section>
+</div>
+</section>
 
-    <!-- DISCOVER JAPAN -->
-    <section class="discover-section">
+<!-- DISCOVER JAPAN -->
+<section class="discover-section">
 
-        <div class="discover-heading">
-            <div>
-                <p class="section-eyebrow">A WORLD OUTSIDE</p>
-                <h2>Discover the beauty of <em>Japan.</em></h2>
-            </div>
+<div class="discover-heading">
+<div>
+<p class="section-eyebrow">A WORLD OUTSIDE</p>
+<h2>Discover the beauty of <em>Japan.</em></h2>
+</div>
 
-            <p>
-                From mountain landscapes to peaceful woodland retreats,
-                adventure is never too far away.
-            </p>
-        </div>
+<p>
+From mountain landscapes to peaceful woodland retreats,
+adventure is never too far away.
+</p>
+</div>
 
-        <div class="discover-grid">
+<div class="discover-grid">
 
-            <a href="/discover" class="discover-card discover-fuji">
-                <div class="discover-overlay"></div>
-                <div class="discover-content">
-                    <span>01 / MOUNTAIN ESCAPES</span>
-                    <h3>Under the shadow<br>of Fuji.</h3>
-                    <span class="discover-link">Discover Japan ↗</span>
-                </div>
-            </a>
+<a href="/discover" class="discover-card discover-fuji">
+<div class="discover-overlay"></div>
+<div class="discover-content">
+<span>01 / MOUNTAIN ESCAPES</span>
+<h3>Under the shadow<br>of Fuji.</h3>
+<span class="discover-link">Discover Japan ↗</span>
+</div>
+</a>
 
-            <a href="/discover" class="discover-card discover-forest">
-                <div class="discover-overlay"></div>
-                <div class="discover-content">
-                    <span>02 / WOODLAND RETREATS</span>
-                    <h3>Find your<br>quiet place.</h3>
-                    <span class="discover-link">Discover Japan ↗</span>
-                </div>
-            </a>
+<a href="/discover" class="discover-card discover-forest">
+<div class="discover-overlay"></div>
+<div class="discover-content">
+<span>02 / WOODLAND RETREATS</span>
+<h3>Find your<br>quiet place.</h3>
+<span class="discover-link">Discover Japan ↗</span>
+</div>
+</a>
 
-            <a href="/discover" class="discover-card discover-lake">
-                <div class="discover-overlay"></div>
-                <div class="discover-content">
-                    <span>03 / LAKESIDE GETAWAYS</span>
-                    <h3>Closer to<br>nature.</h3>
-                    <span class="discover-link">Discover Japan ↗</span>
-                </div>
-            </a>
+<a href="/discover" class="discover-card discover-lake">
+<div class="discover-overlay"></div>
+<div class="discover-content">
+<span>03 / LAKESIDE GETAWAYS</span>
+<h3>Closer to<br>nature.</h3>
+<span class="discover-link">Discover Japan ↗</span>
+</div>
+</a>
 
-        </div>
-    </section>
+</div>
+</section>
 
-    <!-- FINAL CALL TO ACTION -->
-    <section class="closing-section">
-        <div class="closing-content">
+<!-- FINAL CALL TO ACTION -->
+<section class="closing-section">
+<div class="closing-content">
 
-            <p class="section-eyebrow">YOUR NEXT ESCAPE AWAITS</p>
+<p class="section-eyebrow">YOUR NEXT ESCAPE AWAITS</p>
 
-            <h2>
-                The outdoors<br>
-                is calling <em>you.</em>
-            </h2>
+<h2>
+The outdoors<br>
+is calling <em>you.</em>
+</h2>
 
-            <p>
-                Take a break from the everyday.
-                Find somewhere new and make your next adventure count.
-            </p>
+<p>
+Take a break from the everyday.
+Find somewhere new and make your next adventure count.
+</p>
 
-            <a href="/campgrounds" class="closing-button">
-                Find your campground
-                <span class="button-arrow" aria-hidden="true">
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 24"
-                        width="24"
-                        height="24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M7 17 17 7" />
-                        <path d="M7 7h10v10" />
-                    </svg>
-                </span>
-            </a>
+<a href="/campgrounds" class="closing-button">
+Find your campground
+<span class="button-arrow" aria-hidden="true">
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 24 24"
+width="24"
+height="24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.8"
+stroke-linecap="round"
+stroke-linejoin="round">
+<path d="M7 17 17 7" />
+<path d="M7 7h10v10" />
+</svg>
+</span>
+</a>
 
-        </div>
-    </section>
+</div>
+</section>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
+<!-- FOOTER -->
+<footer class="site-footer">
 
-        <div class="footer-main">
+<div class="footer-main">
 
-            <div class="footer-brand">
-                <a href="/" class="brand">Camp<span>Navi.</span></a>
-                <p>Find your place in the wild.</p>
-            </div>
+<div class="footer-brand">
+<a href="/" class="brand">Camp<span>Navi.</span></a>
+<p>Find your place in the wild.</p>
+</div>
 
-            <div class="footer-column">
-                <h4>Explore</h4>
-                <a href="/campgrounds">Campgrounds</a>
-                <a href="/discover">Discover Japan</a>
-            </div>
+<div class="footer-column">
+<h4>Explore</h4>
+<a href="/campgrounds">Campgrounds</a>
+<a href="/discover">Discover Japan</a>
+</div>
 
-            <div class="footer-column">
-                <h4>Your account</h4>
+<div class="footer-column">
+<h4>Your account</h4>
 
-                <% if (!currentUser) { %>
-                    <a href="/login">Login</a>
-                    <a href="/register">Create account</a>
-                <% } else { %>
-                    <a href="/logout">Logout</a>
-                <% } %>
-            </div>
+<% if (!currentUser) { %>
+<a href="/login">Login</a>
+<a href="/register">Create account</a>
+<% } else { %>
+<a href="/logout">Logout</a>
+<% } %>
+</div>
 
-        </div>
+</div>
 
-        <div class="footer-bottom">
-            <span>© <%= new Date().getFullYear() %> Camp Navi. All rights reserved.</span>
-            <a href="/">Made for the love of the outdoors.</a>
-        </div>
+<div class="footer-bottom">
+<span>© <%= new Date().getFullYear() %> Camp Navi. All rights reserved.</span>
+<a href="/">Made for the love of the outdoors.</a>
+</div>
 
-    </footer>
+</footer>
 
-    <!-- MOBILE NAVIGATION -->
-    <script>
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navigation = document.querySelector('.main-nav');
+<!-- MOBILE NAVIGATION -->
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('.main-nav');
 
-        menuToggle.addEventListener('click', () => {
-            const isOpen = navigation.classList.toggle('nav-open');
+menuToggle.addEventListener('click', () => {
+const isOpen = navigation.classList.toggle('nav-open');
 
-            menuToggle.classList.toggle('menu-open', isOpen);
-            menuToggle.setAttribute('aria-expanded', isOpen);
-        });
+menuToggle.classList.toggle('menu-open', isOpen);
+menuToggle.setAttribute('aria-expanded', isOpen);
+});
 
-        navigation.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navigation.classList.remove('nav-open');
-                menuToggle.classList.remove('menu-open');
-                menuToggle.setAttribute('aria-expanded', 'false');
-            });
-        });
-    </script>
+navigation.querySelectorAll('a').forEach(link => {
+link.addEventListener('click', () => {
+navigation.classList.remove('nav-open');
+menuToggle.classList.remove('menu-open');
+menuToggle.setAttribute('aria-expanded', 'false');
+});
+});
+</script>
 
 </body>
 </html>
